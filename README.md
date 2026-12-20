@@ -2,7 +2,7 @@
 
 Aplikasi web sederhana untuk melaporkan dan memantau kerusakan fasilitas di **SMKN 8 Padjajaran**. Cara kerjanya mirip sistem tiket perbaikan: guru melapor, Admin TU menugaskan, petugas sarpras memperbaiki, dan kepala sekolah memantau rekapnya.
 
-**Demo:** https://USERNAME.github.io/NAMA-REPOSITORY
+**Demo:**  https://nifsyarlla.github.io/simpel-pelaporan-sekolah/
 
 > Ganti `USERNAME` dan `NAMA-REPOSITORY` dengan milikmu.
 
